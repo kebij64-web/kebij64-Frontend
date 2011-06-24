@@ -1,11 +1,32 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <script type="text/javascript" src="http://code.jquery.com/jquery-1.6.1.min.js"></script>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/gh-buttons.css">
 </head>
 <body>
-  <?php getTemplate()->display('header.php'); ?>
-  <?php echo $body; ?>
-  <?php //getTemplate()->display('footer.php'); ?>
+  <div id="site">
+    <header>
+      <nav>
+        <?php getTemplate()->display('header.php'); ?>
+      </nav>
+    </header>
+    <div>
+      <?php echo $body; ?>
+    </div>
+    <footer>
+      <?php //getTemplate()->display('footer.php'); ?>
+    </footer>
+  </div>
+  <script type="text/javascript" src="http://code.jquery.com/jquery-1.6.1.min.js"></script>
+  <script type="text/javascript" src="/assets/js/openphoto.js"></script>
+  <script>
+      $(document).ready(function() {
+        op.init.attach();
+        <?php if(isset($js)) { ?>
+          <?php echo $js; ?>
+        <?php } ?>
+      });
+  </script>
 </body>
 </html>

@@ -53,6 +53,11 @@ Download and install the source code. We recommend `/var/www/yourdomain.com` but
     tar -zxvf --group=www-data --owner=www-data openphoto.tar.gz
     mv openphoto-frontend-* yourdomain.com
 
+Assuming that this is a development machine you can make the config writable by the user Apache runs as. Most likely `www-data`.
+
+    mkdir /var/www/yourdomain.com/src/configs/generated
+    chown www-data:www-data /var/www/yourdomain.com/src/configs/generated
+
 ----------------------------------------
 
 ### Setting up Apache and PHP

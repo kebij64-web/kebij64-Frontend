@@ -25,9 +25,9 @@ Use this API to get a user's tags.
 <a name="endpoint"></a>
 ### Endpoint
 
-_Authentication: required_
+_Authentication: optional_
 
-    GET /tags.json
+    GET /tags/list.json
 
 <a name="parameters"></a>
 ### Parameters
@@ -42,12 +42,12 @@ _None_
 <a name="example-curl"></a>
 #### Command line curl
 
-    curl "http://jmathai.openphoto.me/tags.json"
+    curl "http://jmathai.openphoto.me/tags/list.json"
 
 <a name="example-php"></a>
 #### PHP
 
-    $ch = curl_init('http://jmathai.openphoto.me/tags.json');
+    $ch = curl_init('http://jmathai.openphoto.me/tags/list.json');
     curl_exec($ch);
 
 ----------------------------------------
